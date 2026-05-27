@@ -1,0 +1,21 @@
+# Maven / Java
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local backup outputs
+backups/
+*.sql
+
+# OS files
+Thumbs.db
+ehthumbs.db
+
+# IDE folders
+.project
+.classpath
+.settings/

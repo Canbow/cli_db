@@ -1,0 +1,22 @@
+backup:
+  storage:
+    localPath: ./backups
+    s3Bucket: your-bucket-name
+    uploadRetries: 3
+  async:
+    corePoolSize: 2
+    maxPoolSize: 10
+    queueCapacity: 50
+
+spring:
+  main:
+    allow-bean-definition-overriding: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
