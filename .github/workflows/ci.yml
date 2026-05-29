@@ -21,3 +21,12 @@ jobs:
 
       - name: Build and test
         run: mvn -B -DskipTests=false test
+
+      - name: Upload JUnit test results
+        if: always()
+        uses: dorny/test-reporter@v1
+        with:
+          name: Unit Tests
+          path: target/surefire-reports/*.xml
+          reporter: junit
+          fail-on-error: false

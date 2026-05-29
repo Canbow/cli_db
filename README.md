@@ -1,5 +1,7 @@
 # Database Backup CLI (Spring Boot)
 
+[![CI](https://github.com/Canbow/cli_db/actions/workflows/ci.yml/badge.svg)](https://github.com/Canbow/cli_db/actions/workflows/ci.yml)
+
 This project is a Spring Boot-based command-line utility to perform database backups.
 
 What this scaffold provides:
